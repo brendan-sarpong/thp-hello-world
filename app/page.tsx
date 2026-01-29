@@ -8,7 +8,7 @@ export default function Home() {
   return (
       <main style={{ padding: 40, fontFamily: "sans-serif" }}>
         <h1>{text}</h1>
-        <button onClick={() => setText(text === "Hello World" ? "Hello Next.js" : "Hello World")}>
+        <button onClick={() => setText(text === "Hello World :)" ? "Hello Next.js" : "Hello World")}>
           Click me
         </button>
       </main>
